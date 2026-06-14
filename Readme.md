@@ -76,7 +76,3 @@ python main.py
 - Tous les problèmes utilisent **Gurobi** comme solveur.  
   En cas d’absence de licence, le modèle affichera un message d’erreur.
 - Les données d’exemple sont fournies pour chaque cas d’usage (transport, avions, fréquences, p‑median, set covering).
-
----
-
-**Pour toute question relative à l’exécution, veuillez contacter l’équipe projet.**  
